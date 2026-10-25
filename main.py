@@ -1,10 +1,31 @@
-import sys
 import os
+import sys
+
+# 1. FORÇA O PYTHON INTEIRO A USAR UTF-8 (Antes de qualquer outro import)
+os.environ["PYTHONIOENCODING"] = "utf-8"
+
 import subprocess
 import platform
 
+# 2. FORÇA O TERMINAL DO WINDOWS
+if sys.platform.startswith('win'):
+    os.system('chcp 65001 > nul')
+    try:
+        import ctypes
+        kernel32 = ctypes.windll.kernel32
+        kernel32.SetConsoleOutputCP(65001)
+        kernel32.SetConsoleCP(65001)
+    except Exception:
+        pass
+    
+    if hasattr(sys.stdout, 'reconfigure'):
+        sys.stdout.reconfigure(encoding='utf-8')
+    if hasattr(sys.stderr, 'reconfigure'):
+        sys.stderr.reconfigure(encoding='utf-8')
+
+
 APP_NAME = "FastFile"
-APP_VERSION = "1.0.5"
+APP_VERSION = "1.1.0"
 
 if sys.version_info < (3, 8):
     print(f"[{APP_NAME}] ERROR: Python 3.8+ required. Current: {sys.version}")
@@ -147,6 +168,9 @@ def _finish_dependency_install(failed: list):
 
 
 def ensure_dependencies():
+    if getattr(sys, 'frozen', False):
+        return
+
     missing = {mod: pkg for mod, pkg in REQUIRED.items() if not _try_import(mod)}
     if not missing:
         print(f"\033[92m[{APP_NAME}] All dependencies OK — starting...\033[0m\n")

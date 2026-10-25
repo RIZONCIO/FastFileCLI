@@ -1,0 +1,11 @@
+include main.py
+include README.md
+include LICENSE
+recursive-include core    *.py
+recursive-include ui      *.py
+recursive-include locales *.json
+recursive-include locales *.po
+recursive-include locales *.mo
+recursive-exclude * __pycache__
+recursive-exclude * *.pyc
+recursive-exclude * *.pyo

@@ -1,0 +1,991 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: fastfilecli 1.0.5\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "menu_start"
+msgstr "Запустить Узел"
+
+msgid "menu_peers"
+msgstr "Пиры"
+
+msgid "menu_pair"
+msgstr "Сопряжение"
+
+msgid "menu_transfer"
+msgstr "Передача"
+
+msgid "menu_clipboard"
+msgstr "Буфер обмена"
+
+msgid "menu_mobile"
+msgstr "Мобильный"
+
+msgid "menu_settings"
+msgstr "Настройки"
+
+msgid "menu_security"
+msgstr "Безопасность"
+
+msgid "menu_exit"
+msgstr "Выход"
+
+msgid "menu_destruct"
+msgstr "Самоуничтожение"
+
+msgid "status_online"
+msgstr "В СЕТИ"
+
+msgid "status_offline"
+msgstr "НЕ В СЕТИ"
+
+msgid "alias"
+msgstr "Псевдоним"
+
+msgid "peers"
+msgstr "Пиры"
+
+msgid "status"
+msgstr "Статус"
+
+msgid "option"
+msgstr "Вариант"
+
+msgid "invalid_option"
+msgstr "Неверный вариант."
+
+msgid "interrupted"
+msgstr "Прервано (Ctrl+C). Завершение..."
+
+msgid "goodbye"
+msgstr "До свидания!"
+
+msgid "shutting_down"
+msgstr "Завершение FastFile..."
+
+msgid "unexpected_error"
+msgstr "Непредвиденная ошибка"
+
+msgid "press_enter"
+msgstr "Нажмите Enter для продолжения..."
+
+msgid "choose_language"
+msgstr "Select your language / Escolha seu idioma / Elige tu idioma / Выберите язык"
+
+msgid "lang_en"
+msgstr "English"
+
+msgid "lang_pt"
+msgstr "Português (Brasil)"
+
+msgid "lang_es"
+msgstr "Español"
+
+msgid "lang_ru"
+msgstr "Русский"
+
+msgid "start_title"
+msgstr "ЗАПУСК / TOR"
+
+msgid "start_tor_active_hdr"
+msgstr "🧅  Tor сейчас АКТИВЕН"
+
+msgid "start_tor_active_info"
+msgstr "Ваш настоящий IP скрыт через луковую маршрутизацию."
+
+msgid "start_tor_deactivate_q"
+msgstr "Отключить Tor?"
+
+msgid "start_tor_deactivated"
+msgstr "Tor отключён."
+
+msgid "start_tor_ip_visible_now"
+msgstr "Теперь ваш IP виден пирам (всё ещё зашифрован TLS)."
+
+msgid "start_tor_stays_active"
+msgstr "Tor остаётся активным."
+
+msgid "start_tor_off_hdr"
+msgstr "🧅  Tor сейчас ВЫКЛЮЧЕН"
+
+msgid "start_ip_visible"
+msgstr "Ваш IP виден пирам."
+
+msgid "start_tls_not_anon"
+msgstr "Ваше соединение зашифровано TLS, но не полностью анонимно."
+
+msgid "start_ip_risk"
+msgstr "Если ваш IP раскрыт, вы можете быть уязвимы для DDoS или отслеживания."
+
+msgid "start_tor_latency"
+msgstr "Tor добавляет задержку (~100–500 мс на узел)."
+
+msgid "start_tor_slower"
+msgstr "Скорость отправки будет ниже, чем без Tor."
+
+msgid "start_tor_enable_now_q"
+msgstr "Включить Tor сейчас?"
+
+msgid "start_tor_stays_off"
+msgstr "Tor остаётся ВЫКЛЮЧЕННЫМ. Нажмите [1] снова, чтобы включить в любой момент."
+
+msgid "start_tor_intro_hdr"
+msgstr "🧅  Tor — Дополнительная анонимность"
+
+msgid "start_tor_intro_1"
+msgstr "Tor направляет трафик через 3 узла ретрансляции (луковая маршрутизация)."
+
+msgid "start_tor_intro_2"
+msgstr "Пиры видят только выходной IP Tor — никогда ваш настоящий IP."
+
+msgid "start_tor_warn_hdr"
+msgstr "Если вы НЕ включите Tor:"
+
+msgid "start_tor_warn_1"
+msgstr "Ваш настоящий IP может быть раскрыт пирам."
+
+msgid "start_tor_warn_2"
+msgstr "Это может привести к DDoS или целевым атакам."
+
+msgid "start_tor_slower_rec"
+msgstr "Скорость отправки будет ниже. Рекомендуется для конфиденциальности."
+
+msgid "start_tor_enable_strong_q"
+msgstr "Включить Tor? (настоятельно рекомендуется)"
+
+msgid "start_starting_services"
+msgstr "Запуск P2P-сервисов..."
+
+msgid "start_node_started"
+msgstr "Узел запущен!"
+
+msgid "start_identity_hdr"
+msgstr "🪪  Анонимная личность"
+
+msgid "start_label_node_id"
+msgstr "ID узла    "
+
+msgid "start_label_alias"
+msgstr "Псевдоним  "
+
+msgid "start_label_fingerprint"
+msgstr "Отпечаток  "
+
+msgid "start_network_hdr"
+msgstr "🌐  Сеть"
+
+msgid "start_label_port"
+msgstr "Порт       "
+
+msgid "start_label_discovery"
+msgstr "Обнаружение"
+
+msgid "start_label_downloads"
+msgstr "Загрузки   "
+
+msgid "start_tor_off_summary"
+msgstr "Tor ВЫКЛЮЧЕН — IP виден пирам (зашифровано TLS, не анонимно)."
+
+msgid "start_tor_press_again"
+msgstr "Нажмите [1] в любое время, чтобы включить Tor."
+
+msgid "start_autodiscovery"
+msgstr "Автообнаружение активно. Ожидание пиров..."
+
+msgid "start_tor_connecting"
+msgstr "Подключение к сети Tor..."
+
+msgid "start_tor_active_bang"
+msgstr "Tor активен!"
+
+msgid "start_tor_failed"
+msgstr "Сбой Tor"
+
+msgid "start_tor_manual_install"
+msgstr "Установите Tor вручную, если автозагрузка не удалась:"
+
+msgid "err_node_not_started"
+msgstr "Узел не запущен. Сначала используйте [1]."
+
+msgid "peers_title"
+msgstr "ПИРЫ В СЕТИ"
+
+msgid "peers_none_found"
+msgstr "Пиры пока не найдены."
+
+msgid "peers_same_network"
+msgstr "Та же сеть: дождитесь автообнаружения."
+
+msgid "peers_diff_network"
+msgstr "Другая сеть: используйте [3] для подключения по ID узла."
+
+msgid "peers_online_count"
+msgstr "пир(ов) в сети:"
+
+msgid "peers_col_alias"
+msgstr "ПСЕВДОНИМ"
+
+msgid "peers_col_nodeid"
+msgstr "ID УЗЛА"
+
+msgid "peers_col_lastseen"
+msgstr "ПОСЛЕДНИЙ РАЗ"
+
+msgid "peers_seconds_ago"
+msgstr "с назад"
+
+msgid "peers_no_ip_shown"
+msgstr "IP-адреса никогда не показываются — соединения используют только ID узла."
+
+msgid "pair_title"
+msgstr "ПОДКЛЮЧИТЬСЯ К ПИРУ"
+
+msgid "pair_hdr_samewifi"
+msgstr "ℹ  Тот же Wi-Fi vs Разные сети"
+
+msgid "pair_samewifi_lbl"
+msgstr "Тот же Wi-Fi"
+
+msgid "pair_samewifi_desc"
+msgstr "пиры появляются в [2] автоматически — действий не требуется."
+
+msgid "pair_diffnet_lbl"
+msgstr "Разные сети"
+
+msgid "pair_diffnet_sub"
+msgstr "(разные города / дома):"
+
+msgid "pair_code_not_enough_1"
+msgstr "Одного КОДА узла недостаточно — он не содержит"
+
+msgid "pair_code_not_enough_2"
+msgstr "адрес другого человека. Также нужен его IP."
+
+msgid "pair_hdr_howto"
+msgstr "🔌  Как подключиться между разными городами"
+
+msgid "pair_opt_a"
+msgstr "Вариант A — Tailscale VPN (проще всего, бесплатно):"
+
+msgid "pair_opt_a_1"
+msgstr "Оба устанавливают Tailscale: https://tailscale.com/download"
+
+msgid "pair_opt_a_2"
+msgstr "Оба входят в аккаунт и подключаются к одной сети"
+
+msgid "pair_opt_a_3"
+msgstr "Используйте IP Tailscale (100.x.x.x), показанный в приложении Tailscale"
+
+msgid "pair_opt_b"
+msgstr "Вариант B — Tor (максимально приватно):"
+
+msgid "pair_opt_b_1"
+msgstr "Оба включают Tor в [1] Запуск / Tor"
+
+msgid "pair_opt_b_2"
+msgstr "Всё равно нужно сначала обменяться IP по безопасному каналу"
+
+msgid "pair_opt_c"
+msgstr "Вариант C — Проброс порта (продвинутый):"
+
+msgid "pair_opt_c_1"
+msgstr "Откройте TCP-порт 55771 на вашем роутере"
+
+msgid "pair_opt_c_2"
+msgstr "Поделитесь своим ПУБЛИЧНЫМ IP (найдите 'какой у меня ip' в Google)"
+
+msgid "pair_opt_c_3"
+msgstr "Ваш публичный IP — это ваш настоящий адрес — менее приватно"
+
+msgid "pair_code_location"
+msgstr "В этой сессии ваш КОД показан в [5] Профиль."
+
+msgid "pair_share_both"
+msgstr "Поделитесь им И своим IP/VPN-IP с другим человеком."
+
+msgid "pair_enter_ip"
+msgstr "Введите IP-адрес другого человека (VPN, публичный или Tailscale)"
+
+msgid "cancelled"
+msgstr "Отменено."
+
+msgid "pair_enter_port"
+msgstr "Порт"
+
+msgid "pair_invalid_port"
+msgstr "Неверный порт."
+
+msgid "pair_saved"
+msgstr "Адрес пира сохранён"
+
+msgid "pair_check_peers"
+msgstr "Проверьте [2] Просмотр пиров примерно через 20 секунд, чтобы подтвердить соединение."
+
+msgid "pair_if_fails"
+msgstr "Если не подключается, проверьте, что:"
+
+msgid "pair_check_1"
+msgstr "Оба узла запущены ([1])"
+
+msgid "pair_check_2"
+msgstr "IP-адрес указан правильно и доступен"
+
+msgid "pair_check_3"
+msgstr "Порт 55771 не заблокирован файрволом"
+
+msgid "pair_check_4"
+msgstr "При использовании Tailscale: оба устройства в одной сети Tailscale"
+
+msgid "pair_could_not_add"
+msgstr "Не удалось добавить пира. Узел запущен?"
+
+msgid "send_title"
+msgstr "МЕНЮ ПЕРЕДАЧИ"
+
+msgid "send_options_hdr"
+msgstr "Варианты передачи"
+
+msgid "send_opt_send"
+msgstr "Отправить файл(ы)"
+
+msgid "send_opt_queue"
+msgstr "Просмотреть очередь получения"
+
+msgid "option_label"
+msgstr "Вариант"
+
+msgid "err_invalid_option"
+msgstr "Неверный вариант."
+
+msgid "send_make_sure_open"
+msgstr "Убедитесь, что на другом ПК открыт и запущен FastFile (опция [1])."
+
+msgid "send_diff_network_hint"
+msgstr "Если в разных сетях, используйте опцию [3] для ручного подключения."
+
+msgid "send_select_recipient"
+msgstr "Выбрать получателя"
+
+msgid "send_col_code"
+msgstr "КОД"
+
+msgid "send_peer_number"
+msgstr "Номер пира (или его код)"
+
+msgid "send_peer_not_found"
+msgstr "Пир не найден."
+
+msgid "send_sending_to"
+msgstr "Отправка"
+
+msgid "send_how_many_hdr"
+msgstr "Сколько файлов?"
+
+msgid "send_file_selector"
+msgstr "Выбор файла"
+
+msgid "send_mode_1"
+msgstr "Отправить 1 файл"
+
+msgid "send_mode_2"
+msgstr "Отправить несколько файлов"
+
+msgid "send_mode_3"
+msgstr "Отправить файлы в ZIP с паролем"
+
+msgid "send_mode_3_extra"
+msgstr "(дополнительная безопасность)"
+
+msgid "send_mode_4"
+msgstr "Отправить папку (авто-zip)"
+
+msgid "send_mode_label"
+msgstr "Режим"
+
+msgid "queue_title"
+msgstr "ОЧЕРЕДЬ ПОЛУЧЕНИЯ"
+
+msgid "queue_empty"
+msgstr "Очередь пуста."
+
+msgid "queue_pending"
+msgstr "Ожидающие передачи"
+
+msgid "queue_from"
+msgstr "От"
+
+msgid "queue_file"
+msgstr "Файл"
+
+msgid "queue_size"
+msgstr "Размер"
+
+msgid "queue_prompt"
+msgstr "Введите номер для ПРИНЯТИЯ, с префиксом 'd' для ОТКЛОНЕНИЯ (напр. 'd1'), или пусто для отмены"
+
+msgid "queue_accepted"
+msgstr "Передача принята. Загрузится в фоновом режиме."
+
+msgid "queue_denied"
+msgstr "Передача отклонена."
+
+msgid "send1_select_hdr"
+msgstr "Выбрать 1 файл"
+
+msgid "send_opening_selector"
+msgstr "Открытие выбора файла"
+
+msgid "send1_no_file"
+msgstr "Файл не выбран."
+
+msgid "send1_file_not_found"
+msgstr "Файл не найден"
+
+msgid "send1_continue_anyway"
+msgstr "Всё равно продолжить?"
+
+msgid "send1_lbl_file"
+msgstr "Файл       "
+
+msgid "send1_lbl_size"
+msgstr "Размер     "
+
+msgid "send1_lbl_compression"
+msgstr "Сжатие     "
+
+msgid "send1_compression_val"
+msgstr "zlib уровень 6 (автоматически)"
+
+msgid "send1_lbl_routing"
+msgstr "Маршрутизация"
+
+msgid "send1_routing_tor"
+msgstr "через Tor — настоящий IP скрыт"
+
+msgid "send1_routing_direct"
+msgstr "напрямую — IP виден пиру (зашифровано TLS)"
+
+msgid "send1_confirm_send"
+msgstr "Подтвердить отправку?"
+
+msgid "send1_done"
+msgstr "Готово — целостность HMAC проверена ✔"
+
+msgid "send1_failed"
+msgstr "Передача не удалась."
+
+msgid "batch_select_hdr"
+msgstr "Выбрать несколько файлов"
+
+msgid "batch_ctrl_click"
+msgstr "Ctrl+клик, чтобы выбрать сразу несколько файлов."
+
+msgid "batch_navigate"
+msgstr "Перейдите и выберите файлы. Пустой Enter подтверждает."
+
+msgid "batch_no_files"
+msgstr "Файлы не выбраны."
+
+msgid "batch_skipped"
+msgstr "Пропущено"
+
+msgid "batch_blocked"
+msgstr "заблокировано"
+
+msgid "batch_no_valid"
+msgstr "Нет допустимых файлов."
+
+msgid "batch_total"
+msgstr "Всего"
+
+msgid "batch_files_word"
+msgstr "файл(ов)"
+
+msgid "batch_routing_tor"
+msgstr "через Tor — IP скрыт"
+
+msgid "batch_result"
+msgstr "Результат"
+
+msgid "batch_ok"
+msgstr "успешно"
+
+msgid "batch_failed"
+msgstr "с ошибкой"
+
+msgid "folder_hdr"
+msgstr "Отправить папку"
+
+msgid "folder_enter_path"
+msgstr "Введите полный путь к папке, которую хотите отправить."
+
+msgid "folder_path_label"
+msgstr "Путь к папке"
+
+msgid "folder_not_found"
+msgstr "Папка не найдена"
+
+msgid "folder_compressing"
+msgstr "Сжатие папки..."
+
+msgid "folder_compressed"
+msgstr "Папка сжата в"
+
+msgid "folder_sent_ok"
+msgstr "Папка успешно отправлена!"
+
+msgid "folder_zip_error"
+msgstr "Не удалось сжать или отправить папку"
+
+msgid "zip_hdr"
+msgstr "Отправить файлы в ZIP с паролем"
+
+msgid "zip_select_files"
+msgstr "Выберите файлы для упаковки в ZIP."
+
+msgid "zip_files_selected"
+msgstr "Выбрано файлов"
+
+msgid "zip_total_size"
+msgstr "Общий размер"
+
+msgid "zip_password_generated"
+msgstr "Сгенерированный пароль (передайте получателю отдельно):"
+
+msgid "zip_write_down"
+msgstr "Запишите или скопируйте пароль ПЕРЕД подтверждением."
+
+msgid "zip_not_shown_again"
+msgstr "Он больше НЕ будет показан после передачи."
+
+msgid "zip_confirm_saved"
+msgstr "Подтвердить? (пароль сохранён?)"
+
+msgid "zip_creating"
+msgstr "Создание зашифрованного ZIP..."
+
+msgid "zip_created"
+msgstr "ZIP создан — шифрование"
+
+msgid "zip_size"
+msgstr "Размер ZIP"
+
+msgid "zip_sending"
+msgstr "Отправка ZIP через P2P..."
+
+msgid "zip_sent_ok"
+msgstr "ZIP успешно отправлен!"
+
+msgid "zip_remind_password"
+msgstr "Напомните получателю пароль:"
+
+msgid "zip_separate_channel"
+msgstr "Отправьте пароль по ОТДЕЛЬНОМУ каналу (голосовой звонок, Signal и т.д.)."
+
+msgid "zip_never_same_msg"
+msgstr "Никогда не отправляйте пароль в том же сообщении, что и файл."
+
+msgid "zip_create_error"
+msgstr "Не удалось создать ZIP"
+
+msgid "profile_title"
+msgstr "ПРОФИЛЬ / НАСТРОЙКИ"
+
+msgid "profile_start_node_first"
+msgstr "(сначала запустите узел)"
+
+msgid "profile_id_random"
+msgstr "ID и псевдоним полностью случайны — не связаны с именем, хостом или MAC."
+
+msgid "profile_network_hdr"
+msgstr "🌐  Сеть и безопасность"
+
+msgid "profile_lbl_status"
+msgstr "Статус     "
+
+msgid "profile_lbl_tls"
+msgstr "TLS        "
+
+msgid "profile_lbl_integrity"
+msgstr "Целостность"
+
+msgid "profile_per_file"
+msgstr "на файл"
+
+msgid "profile_lbl_ip_exposure"
+msgstr "Раскрытие IP"
+
+msgid "profile_ip_hidden"
+msgstr "скрыт — ID узла используется для всех соединений"
+
+msgid "profile_tor_active"
+msgstr "АКТИВЕН — луковая маршрутизация"
+
+msgid "profile_tor_off"
+msgstr "ВЫКЛЮЧЕН — IP виден пирам (используйте [1] для включения)"
+
+msgid "profile_lbl_tor"
+msgstr "Tor        "
+
+msgid "profile_lbl_cryptolib"
+msgstr "Крипто-библиотека"
+
+msgid "profile_missing"
+msgstr "отсутствует"
+
+msgid "profile_language_hdr"
+msgstr "🌐  Язык"
+
+msgid "profile_current_language"
+msgstr "Текущий язык"
+
+msgid "profile_change_language_q"
+msgstr "Сменить язык?"
+
+msgid "profile_language_changed"
+msgstr "Язык изменён! (для полного эффекта рекомендуется перезапуск)"
+
+msgid "profile_storage_hdr"
+msgstr "📁  Хранилище"
+
+msgid "profile_lbl_workdir"
+msgstr "Рабочая папка"
+
+msgid "profile_lbl_platform"
+msgstr "Платформа  "
+
+msgid "profile_privacy_hdr"
+msgstr "🔒  Конфиденциальность"
+
+msgid "profile_transfer_history"
+msgstr "История передач"
+
+msgid "profile_disabled"
+msgstr "ОТКЛЮЧЕНО"
+
+msgid "profile_disk_logging"
+msgstr "Логирование на диск"
+
+msgid "profile_none"
+msgstr "НЕТ"
+
+msgid "profile_nothing_stored"
+msgstr "Ничто из отправленного или полученного никогда не сохраняется."
+
+msgid "profile_formats_hdr"
+msgstr "📂  Форматы файлов"
+
+msgid "profile_supported"
+msgstr "Поддерживается"
+
+msgid "profile_supported_desc"
+msgstr "любой тип файла — без ограничения размера"
+
+msgid "profile_blocked"
+msgstr "Заблокировано"
+
+msgid "profile_blocked_desc_1"
+msgstr "только чувствительные файлы — учётные данные, ключи, сертификаты,"
+
+msgid "profile_blocked_desc_2"
+msgstr "базы данных, конфиги (.env .pem .key .db .conf .yaml ...)"
+
+msgid "profile_blocked_hint"
+msgstr "Чтобы всё же отправить заблокированный формат: переименуйте его или заархивируйте."
+
+msgid "profile_share_hdr"
+msgstr "🔗  Поделиться FastFile с кем-то"
+
+msgid "profile_share_desc_1"
+msgstr "Сохраняет FastFile.zip в вашу папку Загрузки."
+
+msgid "profile_share_desc_2"
+msgstr "Отправьте ZIP через WhatsApp, Telegram, USB, Google Диск и т.д."
+
+msgid "profile_share_desc_3"
+msgstr "Другой человек распаковывает его и запускает: python main.py"
+
+msgid "profile_share_confirm"
+msgstr "Сохранить FastFile.zip в Загрузки сейчас?"
+
+msgid "sharezip_saved"
+msgstr "FastFile.zip сохранён!"
+
+msgid "sharezip_files_word"
+msgstr "файлов"
+
+msgid "sharezip_share_msg"
+msgstr "Отправьте это сообщение другому человеку:"
+
+msgid "sharezip_box_1"
+msgstr "Привет! Отправляю тебе FastFile — безопасный P2P-инструмент."
+
+msgid "sharezip_box_2"
+msgstr "1. Распакуй FastFile.zip"
+
+msgid "sharezip_box_3"
+msgstr "2. Запусти:  python main.py"
+
+msgid "sharezip_box_4"
+msgstr "3. Запусти узел и поделись со мной своим Кодом"
+
+msgid "sharezip_box_5"
+msgstr "Без аккаунта. Без серверов. Полностью зашифровано."
+
+msgid "sharezip_send_via"
+msgstr "Отправьте FastFile.zip через WhatsApp, Telegram, USB или любой мессенджер."
+
+msgid "sharezip_failed"
+msgstr "Не удалось создать ZIP"
+
+msgid "mobile_title"
+msgstr "ПЕРЕДАЧА ЧЕРЕЗ МОБИЛЬНЫЙ ВЕБ"
+
+msgid "mobile_running_hdr"
+msgstr "📱  Веб-сервер ЗАПУЩЕН"
+
+msgid "mobile_phone_can_connect"
+msgstr "Ваш телефон может подключиться прямо сейчас."
+
+msgid "mobile_stop_q"
+msgstr "Остановить веб-сервер?"
+
+msgid "mobile_stopped"
+msgstr "Остановлено."
+
+msgid "mobile_still_running"
+msgstr "Всё ещё работает."
+
+msgid "mobile_howworks_hdr"
+msgstr "📱  Как это работает"
+
+msgid "mobile_howworks_1"
+msgstr "FastFile открывает страницу в браузере телефона — приложение не нужно."
+
+msgid "mobile_howworks_2"
+msgstr "Ваш телефон и ПК должны быть в ОДНОЙ Wi-Fi сети."
+
+msgid "mobile_howworks_3"
+msgstr "6-значный PIN защищает страницу от нежелательного доступа."
+
+msgid "mobile_howworks_4"
+msgstr "Недоступно извне вашей домашней сети."
+
+msgid "mobile_no_ip"
+msgstr "Локальный IP не обнаружен. Убедитесь, что вы подключены к Wi-Fi."
+
+msgid "mobile_multi_iface"
+msgstr "Обнаружено несколько сетевых интерфейсов. Какой из них подключается к вашему телефону?"
+
+msgid "mobile_hint_home"
+msgstr "домашний Wi-Fi"
+
+msgid "mobile_hint_vpn"
+msgstr "VPN или корпоративная"
+
+msgid "mobile_hint_docker"
+msgstr "Docker или VPN"
+
+msgid "mobile_select_ip"
+msgstr "Выбрать IP"
+
+msgid "mobile_start_q"
+msgstr "Запустить мобильный веб-сервер?"
+
+msgid "mobile_starting"
+msgstr "Запуск веб-сервера..."
+
+msgid "mobile_could_not_start"
+msgstr "Не удалось запустить"
+
+msgid "mobile_scan_hdr"
+msgstr "📱  Введите на телефоне"
+
+msgid "mobile_step1"
+msgstr "Шаг 1"
+
+msgid "mobile_step1_desc"
+msgstr "Подключите телефон к Wi-Fi"
+
+msgid "mobile_step2"
+msgstr "Шаг 2"
+
+msgid "mobile_step2_desc"
+msgstr "Откройте браузер телефона и введите:"
+
+msgid "mobile_step3"
+msgstr "Шаг 3"
+
+msgid "mobile_step3_desc"
+msgstr "Введите этот PIN на странице:"
+
+msgid "mobile_files_saved_note"
+msgstr "Файлы, отправленные с телефона, сохраняются в папке загрузок FastFile."
+
+msgid "mobile_files_appear_note"
+msgstr "Файлы из этой папки появляются на странице для загрузки на телефон."
+
+msgid "mobile_bg_note"
+msgstr "Сервер будет работать в фоне, пока вы не закроете FastFile или не остановите его здесь."
+
+msgid "security_title"
+msgstr "БЕЗОПАСНОСТЬ"
+
+msgid "security_tor_status"
+msgstr "Статус Tor"
+
+msgid "security_your_fingerprint"
+msgstr "Ваш отпечаток"
+
+msgid "security_trusted_peers_hdr"
+msgstr "Доверенные пиры"
+
+msgid "security_no_trusted"
+msgstr "Доверенных пиров не сохранено."
+
+msgid "security_trust_new_q"
+msgstr "Доверять новому пиру по отпечатку?"
+
+msgid "security_peer_alias"
+msgstr "Псевдоним пира"
+
+msgid "security_peer_fingerprint"
+msgstr "Отпечаток пира (SHA-256)"
+
+msgid "security_saved_trusted"
+msgstr "Доверенный пир сохранён"
+
+msgid "destruct_hdr"
+msgstr "САМОУНИЧТОЖЕНИЕ  —  FastFile"
+
+msgid "destruct_irreversible_1"
+msgstr "Это действие"
+
+msgid "destruct_irreversible_2"
+msgstr "НЕОБРАТИМО"
+
+msgid "destruct_irreversible_3"
+msgstr "и приведёт к следующему:"
+
+msgid "destruct_step1"
+msgstr "Остановит Tor, если активен"
+
+msgid "destruct_step2"
+msgstr "Удалит все Python-пакеты, установленные FastFile"
+
+msgid "destruct_step3"
+msgstr "Удалит загруженные файлы (~/.fastfile/downloads)"
+
+msgid "destruct_step4"
+msgstr "Удалит сертификаты и конфигурацию (~/.fastfile)"
+
+msgid "destruct_step5"
+msgstr "Удалит папку программы"
+
+msgid "destruct_personal_safe"
+msgstr "Ваши личные файлы НЕ затрагиваются."
+
+msgid "destruct_type_destroy"
+msgstr "Введите DESTROY для подтверждения"
+
+msgid "destruct_are_you_sure"
+msgstr "Вы уверены? Введите YES"
+
+msgid "destruct_running"
+msgstr "Выполняется самоуничтожение..."
+
+msgid "destruct_done"
+msgstr "Готово. Выход."
+
+msgid "web_wrong_pin"
+msgstr "Неверный PIN. Попробуйте снова."
+
+msgid "web_auth_required"
+msgstr "ТРЕБУЕТСЯ АУТЕНТИФИКАЦИЯ"
+
+msgid "web_enter_pin"
+msgstr "Введите 6-значный PIN, показанный на экране компьютера."
+
+msgid "web_btn_authenticate"
+msgstr "ВОЙТИ"
+
+msgid "web_one_session"
+msgstr "За один сеанс может быть подключено только одно устройство."
+
+msgid "web_dl_title"
+msgstr "ЗАГРУЗКИ"
+
+msgid "web_no_files"
+msgstr "Файлов пока нет."
+
+msgid "web_up_title"
+msgstr "ОТПРАВИТЬ ФАЙЛ"
+
+msgid "web_select_file"
+msgstr "Выберите файл на телефоне для отправки на компьютер."
+
+msgid "web_btn_select_file"
+msgstr "ВЫБРАТЬ ФАЙЛ"
+
+msgid "web_uploading"
+msgstr "Загрузка, пожалуйста подождите..."
+
+msgid "web_lan_only"
+msgstr "Это соединение работает только в вашей локальной сети — ничего не выходит за пределы Wi-Fi."
+
+msgid "web_btn_disconnect"
+msgstr "ОТКЛЮЧИТЬСЯ"
+
+msgid "web_btn_transmit"
+msgstr "ПЕРЕДАТЬ"
+
+msgid "web_btn_transmitting"
+msgstr "ПЕРЕДАЧА..."
+
+msgid "web_err_access_denied"
+msgstr "Доступ запрещён — соединение вне локальной сети."
+
+msgid "web_err_not_found"
+msgstr "Страница не найдена."
+
+msgid "web_btn_home"
+msgstr "ГЛАВНАЯ"
+
+msgid "web_err_file_not_found"
+msgstr "Файл не найден."
+
+msgid "web_btn_back"
+msgstr "НАЗАД"
+
+msgid "web_err_bad_request"
+msgstr "Неверный запрос."
+
+msgid "web_err_no_file"
+msgstr "Файл не был получен."
+
+msgid "web_err_file_blocked"
+msgstr "Этот тип файла заблокирован из соображений безопасности."
+
+msgid "web_print_received"
+msgstr "Получен {name} ({size}) через мобильный веб"
+
+msgid "web_transmit_complete"
+msgstr "ПЕРЕДАЧА ЗАВЕРШЕНА"
+
+msgid "web_file_received"
+msgstr "Файл успешно получен!"
+
+msgid "web_err_not_local_ip"
+msgstr "Не удалось найти локальный IP ({ip}). Вы подключены к Wi-Fi?"
+
+msgid "web_err_bind_port"
+msgstr "Не удалось использовать порт {port}."
+
+msgid "web_confirm_delete"
+msgstr "Удалить этот файл? Это действие необратимо."
+
+msgid "web_btn_delete"
+msgstr "Удалить"
+

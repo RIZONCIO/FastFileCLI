@@ -1,0 +1,7 @@
+cryptography>=41.0
+colorama>=0.4
+zeroconf>=0.60
+stem>=1.8
+PySocks>=1.7
+pyzipper>=0.3
+qrcode>=7.4

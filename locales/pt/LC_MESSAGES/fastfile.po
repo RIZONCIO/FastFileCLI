@@ -1,0 +1,991 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: fastfilecli 1.0.5\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pt\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "menu_start"
+msgstr "Iniciar Nó"
+
+msgid "menu_peers"
+msgstr "Pares"
+
+msgid "menu_pair"
+msgstr "Parear Dispositivo"
+
+msgid "menu_transfer"
+msgstr "Transferir"
+
+msgid "menu_clipboard"
+msgstr "Área de Transferência"
+
+msgid "menu_mobile"
+msgstr "Celular"
+
+msgid "menu_settings"
+msgstr "Configurações"
+
+msgid "menu_security"
+msgstr "Segurança"
+
+msgid "menu_exit"
+msgstr "Sair"
+
+msgid "menu_destruct"
+msgstr "Autodestruição"
+
+msgid "status_online"
+msgstr "ONLINE"
+
+msgid "status_offline"
+msgstr "OFFLINE"
+
+msgid "alias"
+msgstr "Apelido"
+
+msgid "peers"
+msgstr "Pares"
+
+msgid "status"
+msgstr "Status"
+
+msgid "option"
+msgstr "Opção"
+
+msgid "invalid_option"
+msgstr "Opção inválida."
+
+msgid "interrupted"
+msgstr "Interrompido (Ctrl+C). Encerrando..."
+
+msgid "goodbye"
+msgstr "Adeus!"
+
+msgid "shutting_down"
+msgstr "Encerrando FastFile..."
+
+msgid "unexpected_error"
+msgstr "Erro inesperado"
+
+msgid "press_enter"
+msgstr "Pressione Enter para continuar..."
+
+msgid "choose_language"
+msgstr "Select your language / Escolha seu idioma / Elige tu idioma / Выберите язык"
+
+msgid "lang_en"
+msgstr "English"
+
+msgid "lang_pt"
+msgstr "Português (Brasil)"
+
+msgid "lang_es"
+msgstr "Español"
+
+msgid "lang_ru"
+msgstr "Русский"
+
+msgid "start_title"
+msgstr "INICIAR / TOR"
+
+msgid "start_tor_active_hdr"
+msgstr "🧅  O Tor está ATIVO no momento"
+
+msgid "start_tor_active_info"
+msgstr "Seu IP real está oculto via roteamento onion."
+
+msgid "start_tor_deactivate_q"
+msgstr "Desativar o Tor?"
+
+msgid "start_tor_deactivated"
+msgstr "Tor desativado."
+
+msgid "start_tor_ip_visible_now"
+msgstr "Seu IP agora está visível para os pares (ainda criptografado por TLS)."
+
+msgid "start_tor_stays_active"
+msgstr "O Tor continua ativo."
+
+msgid "start_tor_off_hdr"
+msgstr "🧅  O Tor está DESLIGADO no momento"
+
+msgid "start_ip_visible"
+msgstr "Seu IP está visível para os pares."
+
+msgid "start_tls_not_anon"
+msgstr "Sua conexão é criptografada por TLS, mas não é totalmente anônima."
+
+msgid "start_ip_risk"
+msgstr "Se seu IP for exposto, você pode ficar vulnerável a DDoS ou rastreamento."
+
+msgid "start_tor_latency"
+msgstr "O Tor adiciona latência (~100–500 ms por salto)."
+
+msgid "start_tor_slower"
+msgstr "A velocidade de envio será menor do que sem o Tor."
+
+msgid "start_tor_enable_now_q"
+msgstr "Ativar o Tor agora?"
+
+msgid "start_tor_stays_off"
+msgstr "O Tor continua DESLIGADO. Use [1] novamente para ativar quando quiser."
+
+msgid "start_tor_intro_hdr"
+msgstr "🧅  Tor — Anonimato Extra"
+
+msgid "start_tor_intro_1"
+msgstr "O Tor roteia o tráfego por 3 nós de retransmissão (roteamento onion)."
+
+msgid "start_tor_intro_2"
+msgstr "Os pares veem apenas o IP de saída do Tor — nunca seu IP real."
+
+msgid "start_tor_warn_hdr"
+msgstr "Se você NÃO ativar o Tor:"
+
+msgid "start_tor_warn_1"
+msgstr "Seu IP real pode ficar exposto aos pares."
+
+msgid "start_tor_warn_2"
+msgstr "Isso pode levar a ataques DDoS ou direcionados."
+
+msgid "start_tor_slower_rec"
+msgstr "A velocidade de envio será menor. Recomendado para privacidade."
+
+msgid "start_tor_enable_strong_q"
+msgstr "Ativar o Tor? (fortemente recomendado)"
+
+msgid "start_starting_services"
+msgstr "Iniciando serviços P2P..."
+
+msgid "start_node_started"
+msgstr "Nó iniciado!"
+
+msgid "start_identity_hdr"
+msgstr "🪪  Identidade anônima"
+
+msgid "start_label_node_id"
+msgstr "ID do Nó  "
+
+msgid "start_label_alias"
+msgstr "Apelido    "
+
+msgid "start_label_fingerprint"
+msgstr "Impressão digital"
+
+msgid "start_network_hdr"
+msgstr "🌐  Rede"
+
+msgid "start_label_port"
+msgstr "Porta      "
+
+msgid "start_label_discovery"
+msgstr "Descoberta "
+
+msgid "start_label_downloads"
+msgstr "Downloads  "
+
+msgid "start_tor_off_summary"
+msgstr "O Tor está DESLIGADO — IP visível aos pares (criptografado por TLS, não anônimo)."
+
+msgid "start_tor_press_again"
+msgstr "Pressione [1] a qualquer momento para ativar o Tor."
+
+msgid "start_autodiscovery"
+msgstr "Descoberta automática ativa. Aguardando pares..."
+
+msgid "start_tor_connecting"
+msgstr "Conectando à rede Tor..."
+
+msgid "start_tor_active_bang"
+msgstr "Tor ativo!"
+
+msgid "start_tor_failed"
+msgstr "Falha no Tor"
+
+msgid "start_tor_manual_install"
+msgstr "Instale o Tor manualmente se o download automático falhar:"
+
+msgid "err_node_not_started"
+msgstr "Nó não iniciado. Use [1] primeiro."
+
+msgid "peers_title"
+msgstr "PARES ONLINE"
+
+msgid "peers_none_found"
+msgstr "Nenhum par encontrado ainda."
+
+msgid "peers_same_network"
+msgstr "Mesma rede: aguarde a descoberta automática."
+
+msgid "peers_diff_network"
+msgstr "Rede diferente: use [3] para conectar pelo ID do Nó."
+
+msgid "peers_online_count"
+msgstr "par(es) online:"
+
+msgid "peers_col_alias"
+msgstr "APELIDO"
+
+msgid "peers_col_nodeid"
+msgstr "ID DO NÓ"
+
+msgid "peers_col_lastseen"
+msgstr "VISTO POR ÚLTIMO"
+
+msgid "peers_seconds_ago"
+msgstr "s atrás"
+
+msgid "peers_no_ip_shown"
+msgstr "Endereços IP nunca são mostrados — conexões usam apenas o ID do Nó."
+
+msgid "pair_title"
+msgstr "CONECTAR A UM PAR"
+
+msgid "pair_hdr_samewifi"
+msgstr "ℹ  Mesmo Wi-Fi vs Redes diferentes"
+
+msgid "pair_samewifi_lbl"
+msgstr "Mesmo Wi-Fi"
+
+msgid "pair_samewifi_desc"
+msgstr "os pares aparecem em [2] automaticamente — nenhuma ação necessária."
+
+msgid "pair_diffnet_lbl"
+msgstr "Redes diferentes"
+
+msgid "pair_diffnet_sub"
+msgstr "(cidades / casas diferentes):"
+
+msgid "pair_code_not_enough_1"
+msgstr "Apenas o CÓDIGO do Nó não é suficiente — ele não contém"
+
+msgid "pair_code_not_enough_2"
+msgstr "o endereço da outra pessoa. Você também precisa do IP dela."
+
+msgid "pair_hdr_howto"
+msgstr "🔌  Como conectar entre cidades diferentes"
+
+msgid "pair_opt_a"
+msgstr "Opção A — VPN Tailscale (mais fácil, grátis):"
+
+msgid "pair_opt_a_1"
+msgstr "Ambos instalam o Tailscale: https://tailscale.com/download"
+
+msgid "pair_opt_a_2"
+msgstr "Ambos entram e se juntam à mesma rede"
+
+msgid "pair_opt_a_3"
+msgstr "Use o IP do Tailscale (100.x.x.x) mostrado no app Tailscale"
+
+msgid "pair_opt_b"
+msgstr "Opção B — Tor (mais privado):"
+
+msgid "pair_opt_b_1"
+msgstr "Ambos ativam o Tor em [1] Iniciar / Tor"
+
+msgid "pair_opt_b_2"
+msgstr "Ainda é preciso trocar os IPs por um canal seguro primeiro"
+
+msgid "pair_opt_c"
+msgstr "Opção C — Redirecionamento de porta (avançado):"
+
+msgid "pair_opt_c_1"
+msgstr "Abra a porta TCP 55771 no seu roteador"
+
+msgid "pair_opt_c_2"
+msgstr "Compartilhe seu IP PÚBLICO (pesquise 'qual é meu ip' no Google)"
+
+msgid "pair_opt_c_3"
+msgstr "Seu IP público é seu endereço real — menos privado"
+
+msgid "pair_code_location"
+msgstr "Para esta sessão, seu CÓDIGO é mostrado em [5] Perfil."
+
+msgid "pair_share_both"
+msgstr "Compartilhe-o E seu IP/VPN-IP com a outra pessoa."
+
+msgid "pair_enter_ip"
+msgstr "Digite o endereço IP da outra pessoa (VPN, público, ou Tailscale)"
+
+msgid "cancelled"
+msgstr "Cancelado."
+
+msgid "pair_enter_port"
+msgstr "Porta"
+
+msgid "pair_invalid_port"
+msgstr "Porta inválida."
+
+msgid "pair_saved"
+msgstr "Endereço do par salvo"
+
+msgid "pair_check_peers"
+msgstr "Verifique [2] Ver pares em cerca de 20 segundos para confirmar a conexão."
+
+msgid "pair_if_fails"
+msgstr "Se não conectar, verifique se:"
+
+msgid "pair_check_1"
+msgstr "Ambos os nós estão iniciados ([1])"
+
+msgid "pair_check_2"
+msgstr "O endereço IP está correto e acessível"
+
+msgid "pair_check_3"
+msgstr "A porta 55771 não está bloqueada pelo firewall"
+
+msgid "pair_check_4"
+msgstr "Se estiver usando Tailscale: ambos os dispositivos estão na mesma rede Tailscale"
+
+msgid "pair_could_not_add"
+msgstr "Não foi possível adicionar o par. O nó está iniciado?"
+
+msgid "send_title"
+msgstr "MENU DE TRANSFERÊNCIA"
+
+msgid "send_options_hdr"
+msgstr "Opções de transferência"
+
+msgid "send_opt_send"
+msgstr "Enviar arquivo(s)"
+
+msgid "send_opt_queue"
+msgstr "Ver Fila de Recebimento"
+
+msgid "option_label"
+msgstr "Opção"
+
+msgid "err_invalid_option"
+msgstr "Opção inválida."
+
+msgid "send_make_sure_open"
+msgstr "Confirme que o outro PC tem o FastFile aberto e iniciado (opção [1])."
+
+msgid "send_diff_network_hint"
+msgstr "Se estiverem em redes diferentes, use a opção [3] para conectar manualmente."
+
+msgid "send_select_recipient"
+msgstr "Selecionar destinatário"
+
+msgid "send_col_code"
+msgstr "CÓDIGO"
+
+msgid "send_peer_number"
+msgstr "Número do par (ou o código dele)"
+
+msgid "send_peer_not_found"
+msgstr "Par não encontrado."
+
+msgid "send_sending_to"
+msgstr "Enviando para"
+
+msgid "send_how_many_hdr"
+msgstr "Quantos arquivos?"
+
+msgid "send_file_selector"
+msgstr "Seletor de arquivos"
+
+msgid "send_mode_1"
+msgstr "Enviar 1 arquivo"
+
+msgid "send_mode_2"
+msgstr "Enviar múltiplos arquivos"
+
+msgid "send_mode_3"
+msgstr "Enviar arquivos em ZIP protegido por senha"
+
+msgid "send_mode_3_extra"
+msgstr "(segurança extra)"
+
+msgid "send_mode_4"
+msgstr "Enviar uma pasta (zip automático)"
+
+msgid "send_mode_label"
+msgstr "Modo"
+
+msgid "queue_title"
+msgstr "FILA DE RECEBIMENTO"
+
+msgid "queue_empty"
+msgstr "A fila está vazia."
+
+msgid "queue_pending"
+msgstr "Transferências Pendentes"
+
+msgid "queue_from"
+msgstr "De"
+
+msgid "queue_file"
+msgstr "Arquivo"
+
+msgid "queue_size"
+msgstr "Tamanho"
+
+msgid "queue_prompt"
+msgstr "Digite o número para ACEITAR, prefixe com 'd' para NEGAR (ex: 'd1'), ou vazio para cancelar"
+
+msgid "queue_accepted"
+msgstr "Transferência aceita. Será baixada em segundo plano."
+
+msgid "queue_denied"
+msgstr "Transferência negada."
+
+msgid "send1_select_hdr"
+msgstr "Selecionar 1 arquivo"
+
+msgid "send_opening_selector"
+msgstr "Abrindo seletor"
+
+msgid "send1_no_file"
+msgstr "Nenhum arquivo selecionado."
+
+msgid "send1_file_not_found"
+msgstr "Arquivo não encontrado"
+
+msgid "send1_continue_anyway"
+msgstr "Continuar mesmo assim?"
+
+msgid "send1_lbl_file"
+msgstr "Arquivo    "
+
+msgid "send1_lbl_size"
+msgstr "Tamanho    "
+
+msgid "send1_lbl_compression"
+msgstr "Compressão "
+
+msgid "send1_compression_val"
+msgstr "zlib nível 6 (automático)"
+
+msgid "send1_lbl_routing"
+msgstr "Roteamento "
+
+msgid "send1_routing_tor"
+msgstr "via Tor — IP real oculto"
+
+msgid "send1_routing_direct"
+msgstr "direto — IP visível ao par (criptografado por TLS)"
+
+msgid "send1_confirm_send"
+msgstr "Confirmar envio?"
+
+msgid "send1_done"
+msgstr "Concluído — integridade HMAC verificada ✔"
+
+msgid "send1_failed"
+msgstr "Falha na transferência."
+
+msgid "batch_select_hdr"
+msgstr "Selecionar múltiplos arquivos"
+
+msgid "batch_ctrl_click"
+msgstr "Ctrl+clique para selecionar vários arquivos de uma vez."
+
+msgid "batch_navigate"
+msgstr "Navegue e selecione os arquivos. Enter vazio confirma."
+
+msgid "batch_no_files"
+msgstr "Nenhum arquivo selecionado."
+
+msgid "batch_skipped"
+msgstr "Ignorado"
+
+msgid "batch_blocked"
+msgstr "bloqueado"
+
+msgid "batch_no_valid"
+msgstr "Nenhum arquivo válido."
+
+msgid "batch_total"
+msgstr "Total"
+
+msgid "batch_files_word"
+msgstr "arquivo(s)"
+
+msgid "batch_routing_tor"
+msgstr "via Tor — IP oculto"
+
+msgid "batch_result"
+msgstr "Resultado"
+
+msgid "batch_ok"
+msgstr "OK"
+
+msgid "batch_failed"
+msgstr "falhas"
+
+msgid "folder_hdr"
+msgstr "Enviar Pasta"
+
+msgid "folder_enter_path"
+msgstr "Digite o caminho absoluto da pasta que deseja enviar."
+
+msgid "folder_path_label"
+msgstr "Caminho da Pasta"
+
+msgid "folder_not_found"
+msgstr "Pasta não encontrada"
+
+msgid "folder_compressing"
+msgstr "Compactando pasta..."
+
+msgid "folder_compressed"
+msgstr "Pasta compactada para"
+
+msgid "folder_sent_ok"
+msgstr "Pasta enviada com sucesso!"
+
+msgid "folder_zip_error"
+msgstr "Não foi possível compactar ou enviar a pasta"
+
+msgid "zip_hdr"
+msgstr "Enviar arquivos em ZIP protegido por senha"
+
+msgid "zip_select_files"
+msgstr "Selecione os arquivos para colocar no ZIP."
+
+msgid "zip_files_selected"
+msgstr "Arquivos selecionados"
+
+msgid "zip_total_size"
+msgstr "Tamanho total "
+
+msgid "zip_password_generated"
+msgstr "Senha gerada (compartilhe com o destinatário separadamente):"
+
+msgid "zip_write_down"
+msgstr "Anote ou copie a senha ANTES de confirmar."
+
+msgid "zip_not_shown_again"
+msgstr "Ela NÃO será mostrada novamente após a transferência."
+
+msgid "zip_confirm_saved"
+msgstr "Confirmar? (senha salva?)"
+
+msgid "zip_creating"
+msgstr "Criando ZIP criptografado..."
+
+msgid "zip_created"
+msgstr "ZIP criado — criptografia"
+
+msgid "zip_size"
+msgstr "Tamanho do ZIP"
+
+msgid "zip_sending"
+msgstr "Enviando ZIP via P2P..."
+
+msgid "zip_sent_ok"
+msgstr "ZIP enviado com sucesso!"
+
+msgid "zip_remind_password"
+msgstr "Lembre o destinatário da senha:"
+
+msgid "zip_separate_channel"
+msgstr "Envie a senha por um canal SEPARADO (ligação de voz, Signal, etc.)."
+
+msgid "zip_never_same_msg"
+msgstr "Nunca envie a senha na mesma mensagem que o arquivo."
+
+msgid "zip_create_error"
+msgstr "Não foi possível criar o ZIP"
+
+msgid "profile_title"
+msgstr "PERFIL / CONFIGURAÇÕES"
+
+msgid "profile_start_node_first"
+msgstr "(inicie o nó primeiro)"
+
+msgid "profile_id_random"
+msgstr "ID e apelido são puramente aleatórios — sem ligação com nome, hostname ou MAC."
+
+msgid "profile_network_hdr"
+msgstr "🌐  Rede e segurança"
+
+msgid "profile_lbl_status"
+msgstr "Status     "
+
+msgid "profile_lbl_tls"
+msgstr "TLS        "
+
+msgid "profile_lbl_integrity"
+msgstr "Integridade"
+
+msgid "profile_per_file"
+msgstr "por arquivo"
+
+msgid "profile_lbl_ip_exposure"
+msgstr "Exposição de IP"
+
+msgid "profile_ip_hidden"
+msgstr "oculto — ID do Nó usado em todas as conexões"
+
+msgid "profile_tor_active"
+msgstr "ATIVO — roteamento onion"
+
+msgid "profile_tor_off"
+msgstr "DESLIGADO — IP visível aos pares (use [1] para ativar)"
+
+msgid "profile_lbl_tor"
+msgstr "Tor        "
+
+msgid "profile_lbl_cryptolib"
+msgstr "Lib. criptografia"
+
+msgid "profile_missing"
+msgstr "ausente"
+
+msgid "profile_language_hdr"
+msgstr "🌐  Idioma"
+
+msgid "profile_current_language"
+msgstr "Idioma atual"
+
+msgid "profile_change_language_q"
+msgstr "Mudar de idioma?"
+
+msgid "profile_language_changed"
+msgstr "Idioma alterado! (recomendado reiniciar para efeito completo)"
+
+msgid "profile_storage_hdr"
+msgstr "📁  Armazenamento"
+
+msgid "profile_lbl_workdir"
+msgstr "Pasta de trabalho"
+
+msgid "profile_lbl_platform"
+msgstr "Plataforma "
+
+msgid "profile_privacy_hdr"
+msgstr "🔒  Privacidade"
+
+msgid "profile_transfer_history"
+msgstr "Histórico de transferências"
+
+msgid "profile_disabled"
+msgstr "DESATIVADO"
+
+msgid "profile_disk_logging"
+msgstr "Registro em disco"
+
+msgid "profile_none"
+msgstr "NENHUM"
+
+msgid "profile_nothing_stored"
+msgstr "Nada que você envia ou recebe é armazenado."
+
+msgid "profile_formats_hdr"
+msgstr "📂  Formatos de arquivo"
+
+msgid "profile_supported"
+msgstr "Suportado"
+
+msgid "profile_supported_desc"
+msgstr "qualquer tipo de arquivo — sem limite de tamanho"
+
+msgid "profile_blocked"
+msgstr "Bloqueado"
+
+msgid "profile_blocked_desc_1"
+msgstr "apenas arquivos sensíveis — credenciais, chaves, certificados,"
+
+msgid "profile_blocked_desc_2"
+msgstr "bancos de dados, configs (.env .pem .key .db .conf .yaml ...)"
+
+msgid "profile_blocked_hint"
+msgstr "Para enviar um formato bloqueado mesmo assim: renomeie-o ou compacte-o antes."
+
+msgid "profile_share_hdr"
+msgstr "🔗  Compartilhar o FastFile com alguém"
+
+msgid "profile_share_desc_1"
+msgstr "Salva o FastFile.zip na sua pasta de Downloads."
+
+msgid "profile_share_desc_2"
+msgstr "Envie o ZIP via WhatsApp, Telegram, USB, Google Drive, etc."
+
+msgid "profile_share_desc_3"
+msgstr "A outra pessoa extrai o arquivo e executa: python main.py"
+
+msgid "profile_share_confirm"
+msgstr "Salvar o FastFile.zip em Downloads agora?"
+
+msgid "sharezip_saved"
+msgstr "FastFile.zip salvo!"
+
+msgid "sharezip_files_word"
+msgstr "arquivos"
+
+msgid "sharezip_share_msg"
+msgstr "Compartilhe esta mensagem com a outra pessoa:"
+
+msgid "sharezip_box_1"
+msgstr "Oi! Estou te mandando o FastFile — uma ferramenta P2P segura."
+
+msgid "sharezip_box_2"
+msgstr "1. Extraia o FastFile.zip"
+
+msgid "sharezip_box_3"
+msgstr "2. Execute:  python main.py"
+
+msgid "sharezip_box_4"
+msgstr "3. Inicie o nó e compartilhe seu Código comigo"
+
+msgid "sharezip_box_5"
+msgstr "Sem conta. Sem servidores. Totalmente criptografado."
+
+msgid "sharezip_send_via"
+msgstr "Envie o FastFile.zip via WhatsApp, Telegram, USB, ou qualquer app de mensagens."
+
+msgid "sharezip_failed"
+msgstr "Falha ao criar o ZIP"
+
+msgid "mobile_title"
+msgstr "TRANSFERÊNCIA WEB PARA CELULAR"
+
+msgid "mobile_running_hdr"
+msgstr "📱  O servidor web está RODANDO"
+
+msgid "mobile_phone_can_connect"
+msgstr "Seu celular pode se conectar agora mesmo."
+
+msgid "mobile_stop_q"
+msgstr "Parar o servidor web?"
+
+msgid "mobile_stopped"
+msgstr "Parado."
+
+msgid "mobile_still_running"
+msgstr "Ainda rodando."
+
+msgid "mobile_howworks_hdr"
+msgstr "📱  Como funciona"
+
+msgid "mobile_howworks_1"
+msgstr "O FastFile abre uma página no navegador do seu celular — sem precisar de app."
+
+msgid "mobile_howworks_2"
+msgstr "Seu celular e PC precisam estar no MESMO Wi-Fi."
+
+msgid "mobile_howworks_3"
+msgstr "Um PIN de 6 dígitos protege a página contra acessos indesejados."
+
+msgid "mobile_howworks_4"
+msgstr "Não pode ser acessado de fora da sua rede doméstica."
+
+msgid "mobile_no_ip"
+msgstr "Nenhum IP de rede local detectado. Confirme que está conectado ao Wi-Fi."
+
+msgid "mobile_multi_iface"
+msgstr "Várias interfaces de rede detectadas. Qual delas se conecta ao seu celular?"
+
+msgid "mobile_hint_home"
+msgstr "Wi-Fi de casa"
+
+msgid "mobile_hint_vpn"
+msgstr "VPN ou corporativa"
+
+msgid "mobile_hint_docker"
+msgstr "Docker ou VPN"
+
+msgid "mobile_select_ip"
+msgstr "Selecionar IP"
+
+msgid "mobile_start_q"
+msgstr "Iniciar o servidor web para celular?"
+
+msgid "mobile_starting"
+msgstr "Iniciando servidor web..."
+
+msgid "mobile_could_not_start"
+msgstr "Não foi possível iniciar"
+
+msgid "mobile_scan_hdr"
+msgstr "📱  Digite no seu celular"
+
+msgid "mobile_step1"
+msgstr "Passo 1"
+
+msgid "mobile_step1_desc"
+msgstr "Conecte seu celular ao Wi-Fi"
+
+msgid "mobile_step2"
+msgstr "Passo 2"
+
+msgid "mobile_step2_desc"
+msgstr "Abra o navegador do seu celular e digite:"
+
+msgid "mobile_step3"
+msgstr "Passo 3"
+
+msgid "mobile_step3_desc"
+msgstr "Digite este PIN na página:"
+
+msgid "mobile_files_saved_note"
+msgstr "Arquivos enviados do seu celular são salvos na pasta de downloads do FastFile."
+
+msgid "mobile_files_appear_note"
+msgstr "Arquivos dessa pasta aparecem na página para seu celular baixar."
+
+msgid "mobile_bg_note"
+msgstr "O servidor continuará rodando em segundo plano até você fechar o FastFile ou pará-lo aqui."
+
+msgid "security_title"
+msgstr "SEGURANÇA"
+
+msgid "security_tor_status"
+msgstr "Status do Tor"
+
+msgid "security_your_fingerprint"
+msgstr "Sua Impressão Digital"
+
+msgid "security_trusted_peers_hdr"
+msgstr "Pares Confiáveis"
+
+msgid "security_no_trusted"
+msgstr "Nenhum par confiável salvo."
+
+msgid "security_trust_new_q"
+msgstr "Confiar em um novo par pela impressão digital?"
+
+msgid "security_peer_alias"
+msgstr "Apelido do Par"
+
+msgid "security_peer_fingerprint"
+msgstr "Impressão Digital do Par (SHA-256)"
+
+msgid "security_saved_trusted"
+msgstr "Par confiável salvo"
+
+msgid "destruct_hdr"
+msgstr "AUTODESTRUIÇÃO  —  FastFile"
+
+msgid "destruct_irreversible_1"
+msgstr "Esta ação é"
+
+msgid "destruct_irreversible_2"
+msgstr "IRREVERSÍVEL"
+
+msgid "destruct_irreversible_3"
+msgstr "e vai:"
+
+msgid "destruct_step1"
+msgstr "Parar o Tor se estiver ativo"
+
+msgid "destruct_step2"
+msgstr "Desinstalar todos os pacotes Python instalados pelo FastFile"
+
+msgid "destruct_step3"
+msgstr "Remover arquivos baixados (~/.fastfile/downloads)"
+
+msgid "destruct_step4"
+msgstr "Excluir certificados e configurações (~/.fastfile)"
+
+msgid "destruct_step5"
+msgstr "Excluir a pasta do programa"
+
+msgid "destruct_personal_safe"
+msgstr "Seus arquivos pessoais NÃO são afetados."
+
+msgid "destruct_type_destroy"
+msgstr "Digite DESTROY para confirmar"
+
+msgid "destruct_are_you_sure"
+msgstr "Tem certeza? Digite YES"
+
+msgid "destruct_running"
+msgstr "Executando autodestruição..."
+
+msgid "destruct_done"
+msgstr "Concluído. Saindo."
+
+msgid "web_wrong_pin"
+msgstr "PIN incorreto. Tente novamente."
+
+msgid "web_auth_required"
+msgstr "AUTENTICAÇÃO NECESSÁRIA"
+
+msgid "web_enter_pin"
+msgstr "Digite o PIN de 6 dígitos mostrado na tela do computador."
+
+msgid "web_btn_authenticate"
+msgstr "AUTENTICAR"
+
+msgid "web_one_session"
+msgstr "Apenas um dispositivo pode ficar conectado por sessão."
+
+msgid "web_dl_title"
+msgstr "DOWNLOADS"
+
+msgid "web_no_files"
+msgstr "Nenhum arquivo disponível ainda."
+
+msgid "web_up_title"
+msgstr "ENVIAR UM ARQUIVO"
+
+msgid "web_select_file"
+msgstr "Escolha um arquivo do seu celular para enviar ao computador."
+
+msgid "web_btn_select_file"
+msgstr "SELECIONAR ARQUIVO"
+
+msgid "web_uploading"
+msgstr "Enviando, aguarde..."
+
+msgid "web_lan_only"
+msgstr "Esta conexão só funciona na sua rede local — nada sai do seu Wi-Fi."
+
+msgid "web_btn_disconnect"
+msgstr "DESCONECTAR"
+
+msgid "web_btn_transmit"
+msgstr "TRANSMITIR"
+
+msgid "web_btn_transmitting"
+msgstr "TRANSMITINDO..."
+
+msgid "web_err_access_denied"
+msgstr "Acesso negado — conexão fora da rede local."
+
+msgid "web_err_not_found"
+msgstr "Página não encontrada."
+
+msgid "web_btn_home"
+msgstr "INÍCIO"
+
+msgid "web_err_file_not_found"
+msgstr "Arquivo não encontrado."
+
+msgid "web_btn_back"
+msgstr "VOLTAR"
+
+msgid "web_err_bad_request"
+msgstr "Requisição inválida."
+
+msgid "web_err_no_file"
+msgstr "Nenhum arquivo foi recebido."
+
+msgid "web_err_file_blocked"
+msgstr "Este tipo de arquivo é bloqueado por segurança."
+
+msgid "web_print_received"
+msgstr "Recebido {name} ({size}) via web mobile"
+
+msgid "web_transmit_complete"
+msgstr "TRANSMISSÃO CONCLUÍDA"
+
+msgid "web_file_received"
+msgstr "Arquivo recebido com sucesso!"
+
+msgid "web_err_not_local_ip"
+msgstr "Não foi possível encontrar um IP local ({ip}). Você está conectado ao Wi-Fi?"
+
+msgid "web_err_bind_port"
+msgstr "Não foi possível usar a porta {port}."
+
+msgid "web_confirm_delete"
+msgstr "Excluir este arquivo? Isso não pode ser desfeito."
+
+msgid "web_btn_delete"
+msgstr "Excluir"
+

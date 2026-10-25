@@ -1,0 +1,85 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+# ──────────────────────────────────────────────────────
+[project]
+name = "fastfilecli"
+version = "1.0.5"
+description = "FastFile — secure anonymous P2P file transfer over LAN/Tor"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "RIZONCIO" }]
+keywords = ["p2p", "file-transfer", "encryption", "tor", "cli", "privacy"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security :: Cryptography",
+    "Topic :: System :: Networking",
+]
+
+# Dependências obrigatórias (as mesmas do REQUIRED em main.py)
+dependencies = [
+    "cryptography>=41.0",
+    "colorama>=0.4",
+    "zeroconf>=0.60",
+    "stem>=1.8",
+    "PySocks>=1.7",
+    "pyzipper>=0.3",
+    "qrcode>=7.4",
+]
+
+[project.optional-dependencies]
+# Dependências opcionais (as mesmas do OPTIONAL em main.py)
+interfaces = ["netifaces>=0.11", "ifaddr>=0.1"]
+dev = [
+    "pytest>=7",
+    "black>=23",
+    "ruff>=0.4",
+    "pyinstaller>=6.0",
+]
+
+# Entry point CLI: `fastfile` executa `main.main()`
+[project.scripts]
+fastfile = "main:main"
+
+[project.urls]
+Homepage = "https://github.com/RIZONCIO/FastFileCLI"
+Issues   = "https://github.com/RIZONCIO/FastFileCLI/issues"
+
+# ──────────────────────────────────────────────────────
+# Setuptools config (flat layout, estrutura atual)
+# ──────────────────────────────────────────────────────
+[tool.setuptools]
+packages = ["core", "ui", "locales"]
+py-modules = ["main"]
+include-package-data = true
+zip-safe = false
+
+[tool.setuptools.package-data]
+locales = ["*/LC_MESSAGES/*.mo", "*.json"]
+
+# ──────────────────────────────────────────────────────
+# Ferramentas de qualidade
+# ──────────────────────────────────────────────────────
+[tool.black]
+line-length = 100
+target-version = ["py38"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py38"
+select = ["E", "F", "W", "I", "N"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

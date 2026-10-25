@@ -1,0 +1,991 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: fastfilecli 1.0.5\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "menu_start"
+msgstr "Start Node"
+
+msgid "menu_peers"
+msgstr "Peers"
+
+msgid "menu_pair"
+msgstr "Pair Device"
+
+msgid "menu_transfer"
+msgstr "Transfer"
+
+msgid "menu_clipboard"
+msgstr "Clipboard"
+
+msgid "menu_mobile"
+msgstr "Mobile"
+
+msgid "menu_settings"
+msgstr "Settings"
+
+msgid "menu_security"
+msgstr "Security"
+
+msgid "menu_exit"
+msgstr "Exit"
+
+msgid "menu_destruct"
+msgstr "Self-destruct"
+
+msgid "status_online"
+msgstr "ONLINE"
+
+msgid "status_offline"
+msgstr "OFFLINE"
+
+msgid "alias"
+msgstr "Alias"
+
+msgid "peers"
+msgstr "Peers"
+
+msgid "status"
+msgstr "Status"
+
+msgid "option"
+msgstr "Option"
+
+msgid "invalid_option"
+msgstr "Invalid option."
+
+msgid "interrupted"
+msgstr "Interrupted (Ctrl+C). Shutting down..."
+
+msgid "goodbye"
+msgstr "Goodbye!"
+
+msgid "shutting_down"
+msgstr "Shutting down FastFile..."
+
+msgid "unexpected_error"
+msgstr "Unexpected error"
+
+msgid "press_enter"
+msgstr "Press Enter to continue..."
+
+msgid "choose_language"
+msgstr "Select your language / Escolha seu idioma / Elige tu idioma / Выберите язык"
+
+msgid "lang_en"
+msgstr "English"
+
+msgid "lang_pt"
+msgstr "Português (Brasil)"
+
+msgid "lang_es"
+msgstr "Español"
+
+msgid "lang_ru"
+msgstr "Русский"
+
+msgid "start_title"
+msgstr "START / TOR"
+
+msgid "start_tor_active_hdr"
+msgstr "🧅  Tor is currently ACTIVE"
+
+msgid "start_tor_active_info"
+msgstr "Your real IP is hidden via onion routing."
+
+msgid "start_tor_deactivate_q"
+msgstr "Deactivate Tor?"
+
+msgid "start_tor_deactivated"
+msgstr "Tor deactivated."
+
+msgid "start_tor_ip_visible_now"
+msgstr "Your IP is now visible to peers (still encrypted by TLS)."
+
+msgid "start_tor_stays_active"
+msgstr "Tor stays active."
+
+msgid "start_tor_off_hdr"
+msgstr "🧅  Tor is currently OFF"
+
+msgid "start_ip_visible"
+msgstr "Your IP is visible to peers."
+
+msgid "start_tls_not_anon"
+msgstr "Your connection is encrypted by TLS, but not fully anonymous."
+
+msgid "start_ip_risk"
+msgstr "If your IP is exposed, you may be vulnerable to DDoS or tracking."
+
+msgid "start_tor_latency"
+msgstr "Tor adds latency (~100–500 ms per hop)."
+
+msgid "start_tor_slower"
+msgstr "Upload speed will be lower than without Tor."
+
+msgid "start_tor_enable_now_q"
+msgstr "Enable Tor now?"
+
+msgid "start_tor_stays_off"
+msgstr "Tor stays OFF. Use [1] again to enable anytime."
+
+msgid "start_tor_intro_hdr"
+msgstr "🧅  Tor — Extra Anonymity"
+
+msgid "start_tor_intro_1"
+msgstr "Tor routes traffic through 3 relay nodes (onion routing)."
+
+msgid "start_tor_intro_2"
+msgstr "Peers see only the Tor exit IP — never your real IP."
+
+msgid "start_tor_warn_hdr"
+msgstr "If you do NOT enable Tor:"
+
+msgid "start_tor_warn_1"
+msgstr "Your real IP may be exposed to peers."
+
+msgid "start_tor_warn_2"
+msgstr "This can lead to DDoS or targeted attacks."
+
+msgid "start_tor_slower_rec"
+msgstr "Upload speed will be lower. Recommended for privacy."
+
+msgid "start_tor_enable_strong_q"
+msgstr "Enable Tor? (strongly recommended)"
+
+msgid "start_starting_services"
+msgstr "Starting P2P services..."
+
+msgid "start_node_started"
+msgstr "Node started!"
+
+msgid "start_identity_hdr"
+msgstr "🪪  Anonymous identity"
+
+msgid "start_label_node_id"
+msgstr "Node ID    "
+
+msgid "start_label_alias"
+msgstr "Alias      "
+
+msgid "start_label_fingerprint"
+msgstr "Fingerprint"
+
+msgid "start_network_hdr"
+msgstr "🌐  Network"
+
+msgid "start_label_port"
+msgstr "Port       "
+
+msgid "start_label_discovery"
+msgstr "Discovery  "
+
+msgid "start_label_downloads"
+msgstr "Downloads  "
+
+msgid "start_tor_off_summary"
+msgstr "Tor is OFF — IP visible to peers (TLS encrypted, not anonymous)."
+
+msgid "start_tor_press_again"
+msgstr "Press [1] again at any time to enable Tor."
+
+msgid "start_autodiscovery"
+msgstr "Auto-discovery active. Waiting for peers..."
+
+msgid "start_tor_connecting"
+msgstr "Connecting to Tor network..."
+
+msgid "start_tor_active_bang"
+msgstr "Tor active!"
+
+msgid "start_tor_failed"
+msgstr "Tor failed"
+
+msgid "start_tor_manual_install"
+msgstr "Install Tor manually if auto-download fails:"
+
+msgid "err_node_not_started"
+msgstr "Node not started. Use [1] first."
+
+msgid "peers_title"
+msgstr "PEERS ONLINE"
+
+msgid "peers_none_found"
+msgstr "No peers found yet."
+
+msgid "peers_same_network"
+msgstr "Same network: wait for auto-discovery."
+
+msgid "peers_diff_network"
+msgstr "Different network: use [3] to connect by Node ID."
+
+msgid "peers_online_count"
+msgstr "peer(s) online:"
+
+msgid "peers_col_alias"
+msgstr "ALIAS"
+
+msgid "peers_col_nodeid"
+msgstr "NODE ID"
+
+msgid "peers_col_lastseen"
+msgstr "LAST SEEN"
+
+msgid "peers_seconds_ago"
+msgstr "s ago"
+
+msgid "peers_no_ip_shown"
+msgstr "IP addresses are never shown — connections use Node ID only."
+
+msgid "pair_title"
+msgstr "CONNECT TO PEER"
+
+msgid "pair_hdr_samewifi"
+msgstr "ℹ  Same Wi-Fi vs Different networks"
+
+msgid "pair_samewifi_lbl"
+msgstr "Same Wi-Fi"
+
+msgid "pair_samewifi_desc"
+msgstr "peers appear in [2] automatically — no action needed."
+
+msgid "pair_diffnet_lbl"
+msgstr "Different networks"
+
+msgid "pair_diffnet_sub"
+msgstr "(different cities / homes):"
+
+msgid "pair_code_not_enough_1"
+msgstr "The Node CODE alone is NOT enough — it does not contain"
+
+msgid "pair_code_not_enough_2"
+msgstr "the other person's address. You also need their IP."
+
+msgid "pair_hdr_howto"
+msgstr "🔌  How to connect between different cities"
+
+msgid "pair_opt_a"
+msgstr "Option A — Tailscale VPN (easiest, free):"
+
+msgid "pair_opt_a_1"
+msgstr "Both install Tailscale: https://tailscale.com/download"
+
+msgid "pair_opt_a_2"
+msgstr "Both sign in and join the same network"
+
+msgid "pair_opt_a_3"
+msgstr "Use the Tailscale IP (100.x.x.x) shown in the Tailscale app"
+
+msgid "pair_opt_b"
+msgstr "Option B — Tor (most private):"
+
+msgid "pair_opt_b_1"
+msgstr "Both enable Tor in [1] Start / Tor"
+
+msgid "pair_opt_b_2"
+msgstr "Still need to exchange IPs through a secure channel first"
+
+msgid "pair_opt_c"
+msgstr "Option C — Port forward (advanced):"
+
+msgid "pair_opt_c_1"
+msgstr "Open TCP port 55771 on your router"
+
+msgid "pair_opt_c_2"
+msgstr "Share your PUBLIC IP (search 'what is my ip' on Google)"
+
+msgid "pair_opt_c_3"
+msgstr "Your public IP is your real address — less private"
+
+msgid "pair_code_location"
+msgstr "For this session, your CODE is shown in [5] Profile."
+
+msgid "pair_share_both"
+msgstr "Share it AND your IP/VPN-IP with the other person."
+
+msgid "pair_enter_ip"
+msgstr "Enter the other person's IP address (VPN, public, or Tailscale)"
+
+msgid "cancelled"
+msgstr "Cancelled."
+
+msgid "pair_enter_port"
+msgstr "Port"
+
+msgid "pair_invalid_port"
+msgstr "Invalid port."
+
+msgid "pair_saved"
+msgstr "Peer address saved"
+
+msgid "pair_check_peers"
+msgstr "Check [2] View peers in about 20 seconds to confirm connection."
+
+msgid "pair_if_fails"
+msgstr "If it doesn't connect, check that:"
+
+msgid "pair_check_1"
+msgstr "Both nodes are started ([1])"
+
+msgid "pair_check_2"
+msgstr "The IP address is correct and reachable"
+
+msgid "pair_check_3"
+msgstr "Port 55771 is not blocked by firewall"
+
+msgid "pair_check_4"
+msgstr "If using Tailscale: both devices are in the same Tailscale network"
+
+msgid "pair_could_not_add"
+msgstr "Could not add peer. Is the node started?"
+
+msgid "send_title"
+msgstr "TRANSFER MENU"
+
+msgid "send_options_hdr"
+msgstr "Transfer Options"
+
+msgid "send_opt_send"
+msgstr "Send file(s)"
+
+msgid "send_opt_queue"
+msgstr "View Receive Queue"
+
+msgid "option_label"
+msgstr "Option"
+
+msgid "err_invalid_option"
+msgstr "Invalid option."
+
+msgid "send_make_sure_open"
+msgstr "Make sure the other PC has FastFile open and started (option [1])."
+
+msgid "send_diff_network_hint"
+msgstr "If on different networks, use option [3] to connect manually."
+
+msgid "send_select_recipient"
+msgstr "Select recipient"
+
+msgid "send_col_code"
+msgstr "CODE"
+
+msgid "send_peer_number"
+msgstr "Peer number (or their code)"
+
+msgid "send_peer_not_found"
+msgstr "Peer not found."
+
+msgid "send_sending_to"
+msgstr "Sending to"
+
+msgid "send_how_many_hdr"
+msgstr "How many files?"
+
+msgid "send_file_selector"
+msgstr "File selector"
+
+msgid "send_mode_1"
+msgstr "Send 1 file"
+
+msgid "send_mode_2"
+msgstr "Send multiple files"
+
+msgid "send_mode_3"
+msgstr "Send files in password-protected ZIP"
+
+msgid "send_mode_3_extra"
+msgstr "(extra security)"
+
+msgid "send_mode_4"
+msgstr "Send a folder (auto-zip)"
+
+msgid "send_mode_label"
+msgstr "Mode"
+
+msgid "queue_title"
+msgstr "RECEIVE QUEUE"
+
+msgid "queue_empty"
+msgstr "Queue is empty."
+
+msgid "queue_pending"
+msgstr "Pending Transfers"
+
+msgid "queue_from"
+msgstr "From"
+
+msgid "queue_file"
+msgstr "File"
+
+msgid "queue_size"
+msgstr "Size"
+
+msgid "queue_prompt"
+msgstr "Enter number to ACCEPT, prefix with 'd' to DENY (e.g., 'd1'), or empty to cancel"
+
+msgid "queue_accepted"
+msgstr "Transfer accepted. It will download in the background."
+
+msgid "queue_denied"
+msgstr "Transfer denied."
+
+msgid "send1_select_hdr"
+msgstr "Select 1 file"
+
+msgid "send_opening_selector"
+msgstr "Opening selector"
+
+msgid "send1_no_file"
+msgstr "No file selected."
+
+msgid "send1_file_not_found"
+msgstr "File not found"
+
+msgid "send1_continue_anyway"
+msgstr "Continue anyway?"
+
+msgid "send1_lbl_file"
+msgstr "File       "
+
+msgid "send1_lbl_size"
+msgstr "Size       "
+
+msgid "send1_lbl_compression"
+msgstr "Compression"
+
+msgid "send1_compression_val"
+msgstr "zlib level 6 (automatic)"
+
+msgid "send1_lbl_routing"
+msgstr "Routing    "
+
+msgid "send1_routing_tor"
+msgstr "via Tor — real IP hidden"
+
+msgid "send1_routing_direct"
+msgstr "direct — IP visible to peer (TLS encrypted)"
+
+msgid "send1_confirm_send"
+msgstr "Confirm send?"
+
+msgid "send1_done"
+msgstr "Done — HMAC integrity verified ✔"
+
+msgid "send1_failed"
+msgstr "Transfer failed."
+
+msgid "batch_select_hdr"
+msgstr "Select multiple files"
+
+msgid "batch_ctrl_click"
+msgstr "Ctrl+click to select multiple files at once."
+
+msgid "batch_navigate"
+msgstr "Navigate and select files. Empty Enter confirms."
+
+msgid "batch_no_files"
+msgstr "No files selected."
+
+msgid "batch_skipped"
+msgstr "Skipped"
+
+msgid "batch_blocked"
+msgstr "blocked"
+
+msgid "batch_no_valid"
+msgstr "No valid files."
+
+msgid "batch_total"
+msgstr "Total"
+
+msgid "batch_files_word"
+msgstr "file(s)"
+
+msgid "batch_routing_tor"
+msgstr "via Tor — IP hidden"
+
+msgid "batch_result"
+msgstr "Result"
+
+msgid "batch_ok"
+msgstr "OK"
+
+msgid "batch_failed"
+msgstr "failed"
+
+msgid "folder_hdr"
+msgstr "Send Folder"
+
+msgid "folder_enter_path"
+msgstr "Enter the absolute path to the folder you want to send."
+
+msgid "folder_path_label"
+msgstr "Folder Path"
+
+msgid "folder_not_found"
+msgstr "Folder not found"
+
+msgid "folder_compressing"
+msgstr "Compressing folder..."
+
+msgid "folder_compressed"
+msgstr "Folder compressed to"
+
+msgid "folder_sent_ok"
+msgstr "Folder sent successfully!"
+
+msgid "folder_zip_error"
+msgstr "Could not zip or send folder"
+
+msgid "zip_hdr"
+msgstr "Send files in password-protected ZIP"
+
+msgid "zip_select_files"
+msgstr "Select the files to pack into the ZIP."
+
+msgid "zip_files_selected"
+msgstr "Files selected"
+
+msgid "zip_total_size"
+msgstr "Total size    "
+
+msgid "zip_password_generated"
+msgstr "Generated password (share this with the recipient separately):"
+
+msgid "zip_write_down"
+msgstr "Write down or copy the password BEFORE confirming."
+
+msgid "zip_not_shown_again"
+msgstr "It will NOT be shown again after the transfer."
+
+msgid "zip_confirm_saved"
+msgstr "Confirm? (password saved?)"
+
+msgid "zip_creating"
+msgstr "Creating encrypted ZIP..."
+
+msgid "zip_created"
+msgstr "ZIP created — encryption"
+
+msgid "zip_size"
+msgstr "ZIP size"
+
+msgid "zip_sending"
+msgstr "Sending ZIP via P2P..."
+
+msgid "zip_sent_ok"
+msgstr "ZIP sent successfully!"
+
+msgid "zip_remind_password"
+msgstr "Remind the recipient of the password:"
+
+msgid "zip_separate_channel"
+msgstr "Send the password via a SEPARATE channel (voice call, Signal, etc.)."
+
+msgid "zip_never_same_msg"
+msgstr "Never send the password in the same message as the file."
+
+msgid "zip_create_error"
+msgstr "Could not create ZIP"
+
+msgid "profile_title"
+msgstr "PROFILE / SETTINGS"
+
+msgid "profile_start_node_first"
+msgstr "(start node first)"
+
+msgid "profile_id_random"
+msgstr "ID and alias are pure random — no link to name, hostname or MAC."
+
+msgid "profile_network_hdr"
+msgstr "🌐  Network & security"
+
+msgid "profile_lbl_status"
+msgstr "Status     "
+
+msgid "profile_lbl_tls"
+msgstr "TLS        "
+
+msgid "profile_lbl_integrity"
+msgstr "Integrity  "
+
+msgid "profile_per_file"
+msgstr "per file"
+
+msgid "profile_lbl_ip_exposure"
+msgstr "IP exposure"
+
+msgid "profile_ip_hidden"
+msgstr "hidden — Node ID used for all connections"
+
+msgid "profile_tor_active"
+msgstr "ACTIVE — onion routing"
+
+msgid "profile_tor_off"
+msgstr "OFF — IP visible to peers (use [1] to enable)"
+
+msgid "profile_lbl_tor"
+msgstr "Tor        "
+
+msgid "profile_lbl_cryptolib"
+msgstr "Crypto lib "
+
+msgid "profile_missing"
+msgstr "missing"
+
+msgid "profile_language_hdr"
+msgstr "🌐  Language"
+
+msgid "profile_current_language"
+msgstr "Current Language"
+
+msgid "profile_change_language_q"
+msgstr "Change language?"
+
+msgid "profile_language_changed"
+msgstr "Language changed! (Restart recommended for full effect)"
+
+msgid "profile_storage_hdr"
+msgstr "📁  Storage"
+
+msgid "profile_lbl_workdir"
+msgstr "Work dir   "
+
+msgid "profile_lbl_platform"
+msgstr "Platform   "
+
+msgid "profile_privacy_hdr"
+msgstr "🔒  Privacy"
+
+msgid "profile_transfer_history"
+msgstr "Transfer history"
+
+msgid "profile_disabled"
+msgstr "DISABLED"
+
+msgid "profile_disk_logging"
+msgstr "Disk logging"
+
+msgid "profile_none"
+msgstr "NONE"
+
+msgid "profile_nothing_stored"
+msgstr "Nothing you send or receive is ever stored."
+
+msgid "profile_formats_hdr"
+msgstr "📂  File formats"
+
+msgid "profile_supported"
+msgstr "Supported"
+
+msgid "profile_supported_desc"
+msgstr "any file type — no size limit"
+
+msgid "profile_blocked"
+msgstr "Blocked"
+
+msgid "profile_blocked_desc_1"
+msgstr "sensitive files only — credentials, keys, certs,"
+
+msgid "profile_blocked_desc_2"
+msgstr "databases, configs (.env .pem .key .db .conf .yaml ...)"
+
+msgid "profile_blocked_hint"
+msgstr "To send a blocked format anyway: rename it or zip it first."
+
+msgid "profile_share_hdr"
+msgstr "🔗  Share FastFile with someone"
+
+msgid "profile_share_desc_1"
+msgstr "Saves FastFile.zip to your Downloads folder."
+
+msgid "profile_share_desc_2"
+msgstr "Send the ZIP via WhatsApp, Telegram, USB, Google Drive, etc."
+
+msgid "profile_share_desc_3"
+msgstr "The other person extracts it and runs: python main.py"
+
+msgid "profile_share_confirm"
+msgstr "Save FastFile.zip to Downloads now?"
+
+msgid "sharezip_saved"
+msgstr "FastFile.zip saved!"
+
+msgid "sharezip_files_word"
+msgstr "files"
+
+msgid "sharezip_share_msg"
+msgstr "Share this message with the other person:"
+
+msgid "sharezip_box_1"
+msgstr "Hey! I'm sending you FastFile — a secure P2P tool."
+
+msgid "sharezip_box_2"
+msgstr "1. Extract FastFile.zip"
+
+msgid "sharezip_box_3"
+msgstr "2. Run:  python main.py"
+
+msgid "sharezip_box_4"
+msgstr "3. Start the node and share your Code with me"
+
+msgid "sharezip_box_5"
+msgstr "No account. No servers. Fully encrypted."
+
+msgid "sharezip_send_via"
+msgstr "Send FastFile.zip via WhatsApp, Telegram, USB, or any messaging app."
+
+msgid "sharezip_failed"
+msgstr "Failed to create ZIP"
+
+msgid "mobile_title"
+msgstr "MOBILE WEB TRANSFER"
+
+msgid "mobile_running_hdr"
+msgstr "📱  Web server is RUNNING"
+
+msgid "mobile_phone_can_connect"
+msgstr "Your phone can connect right now."
+
+msgid "mobile_stop_q"
+msgstr "Stop the web server?"
+
+msgid "mobile_stopped"
+msgstr "Stopped."
+
+msgid "mobile_still_running"
+msgstr "Still running."
+
+msgid "mobile_howworks_hdr"
+msgstr "📱  How it works"
+
+msgid "mobile_howworks_1"
+msgstr "FastFile opens a page on your phone's browser — no app needed."
+
+msgid "mobile_howworks_2"
+msgstr "Your phone and PC must be on the SAME Wi-Fi."
+
+msgid "mobile_howworks_3"
+msgstr "A 6-digit PIN protects the page from unwanted access."
+
+msgid "mobile_howworks_4"
+msgstr "Cannot be accessed from outside your home network."
+
+msgid "mobile_no_ip"
+msgstr "No local network IP detected. Make sure you're connected to Wi-Fi."
+
+msgid "mobile_multi_iface"
+msgstr "Multiple network interfaces detected. Which one connects to your phone?"
+
+msgid "mobile_hint_home"
+msgstr "home Wi-Fi"
+
+msgid "mobile_hint_vpn"
+msgstr "VPN or enterprise"
+
+msgid "mobile_hint_docker"
+msgstr "Docker or VPN"
+
+msgid "mobile_select_ip"
+msgstr "Select IP"
+
+msgid "mobile_start_q"
+msgstr "Start the mobile web server?"
+
+msgid "mobile_starting"
+msgstr "Starting web server..."
+
+msgid "mobile_could_not_start"
+msgstr "Could not start"
+
+msgid "mobile_scan_hdr"
+msgstr "📱  Type on your phone"
+
+msgid "mobile_step1"
+msgstr "Step 1"
+
+msgid "mobile_step1_desc"
+msgstr "Connect your phone to Wi-Fi"
+
+msgid "mobile_step2"
+msgstr "Step 2"
+
+msgid "mobile_step2_desc"
+msgstr "Open your phone browser and type:"
+
+msgid "mobile_step3"
+msgstr "Step 3"
+
+msgid "mobile_step3_desc"
+msgstr "Enter this PIN on the page:"
+
+msgid "mobile_files_saved_note"
+msgstr "Files sent from your phone are saved in the FastFile downloads folder."
+
+msgid "mobile_files_appear_note"
+msgstr "Files in that folder appear on the page for your phone to download."
+
+msgid "mobile_bg_note"
+msgstr "Server will run in the background until you close FastFile or stop it here."
+
+msgid "security_title"
+msgstr "SECURITY"
+
+msgid "security_tor_status"
+msgstr "Tor Status"
+
+msgid "security_your_fingerprint"
+msgstr "Your Fingerprint"
+
+msgid "security_trusted_peers_hdr"
+msgstr "Trusted Peers"
+
+msgid "security_no_trusted"
+msgstr "No trusted peers saved."
+
+msgid "security_trust_new_q"
+msgstr "Trust a new peer by fingerprint?"
+
+msgid "security_peer_alias"
+msgstr "Peer Alias"
+
+msgid "security_peer_fingerprint"
+msgstr "Peer Fingerprint (SHA-256)"
+
+msgid "security_saved_trusted"
+msgstr "Saved trusted peer"
+
+msgid "destruct_hdr"
+msgstr "SELF-DESTRUCT  —  FastFile"
+
+msgid "destruct_irreversible_1"
+msgstr "This action is"
+
+msgid "destruct_irreversible_2"
+msgstr "IRREVERSIBLE"
+
+msgid "destruct_irreversible_3"
+msgstr "and will:"
+
+msgid "destruct_step1"
+msgstr "Stop Tor if active"
+
+msgid "destruct_step2"
+msgstr "Uninstall all Python packages installed by FastFile"
+
+msgid "destruct_step3"
+msgstr "Remove downloaded files (~/.fastfile/downloads)"
+
+msgid "destruct_step4"
+msgstr "Delete certificates and config (~/.fastfile)"
+
+msgid "destruct_step5"
+msgstr "Delete the program folder"
+
+msgid "destruct_personal_safe"
+msgstr "Your personal files are NOT affected."
+
+msgid "destruct_type_destroy"
+msgstr "Type DESTROY to confirm"
+
+msgid "destruct_are_you_sure"
+msgstr "Are you sure? Type YES"
+
+msgid "destruct_running"
+msgstr "Running self-destruct..."
+
+msgid "destruct_done"
+msgstr "Done. Exiting."
+
+msgid "web_wrong_pin"
+msgstr "Wrong PIN. Try again."
+
+msgid "web_auth_required"
+msgstr "AUTHENTICATION REQUIRED"
+
+msgid "web_enter_pin"
+msgstr "Enter the 6-digit PIN shown on the computer screen."
+
+msgid "web_btn_authenticate"
+msgstr "AUTHENTICATE"
+
+msgid "web_one_session"
+msgstr "Only one device can be connected per session."
+
+msgid "web_dl_title"
+msgstr "DOWNLOADS"
+
+msgid "web_no_files"
+msgstr "No files available yet."
+
+msgid "web_up_title"
+msgstr "SEND A FILE"
+
+msgid "web_select_file"
+msgstr "Choose a file from your phone to send to the computer."
+
+msgid "web_btn_select_file"
+msgstr "SELECT FILE"
+
+msgid "web_uploading"
+msgstr "Uploading, please wait..."
+
+msgid "web_lan_only"
+msgstr "This connection only works on your local network — nothing leaves your Wi-Fi."
+
+msgid "web_btn_disconnect"
+msgstr "DISCONNECT"
+
+msgid "web_btn_transmit"
+msgstr "TRANSMIT"
+
+msgid "web_btn_transmitting"
+msgstr "TRANSMITTING..."
+
+msgid "web_err_access_denied"
+msgstr "Access denied — connection outside the local network."
+
+msgid "web_err_not_found"
+msgstr "Page not found."
+
+msgid "web_btn_home"
+msgstr "HOME"
+
+msgid "web_err_file_not_found"
+msgstr "File not found."
+
+msgid "web_btn_back"
+msgstr "BACK"
+
+msgid "web_err_bad_request"
+msgstr "Bad request."
+
+msgid "web_err_no_file"
+msgstr "No file was received."
+
+msgid "web_err_file_blocked"
+msgstr "This file type is blocked for security reasons."
+
+msgid "web_print_received"
+msgstr "Received {name} ({size}) via mobile web"
+
+msgid "web_transmit_complete"
+msgstr "TRANSMISSION COMPLETE"
+
+msgid "web_file_received"
+msgstr "File received successfully!"
+
+msgid "web_err_not_local_ip"
+msgstr "Could not find a local IP ({ip}). Are you connected to Wi-Fi?"
+
+msgid "web_err_bind_port"
+msgstr "Could not bind to port {port}."
+
+msgid "web_confirm_delete"
+msgstr "Delete this file? This cannot be undone."
+
+msgid "web_btn_delete"
+msgstr "Delete"
+
